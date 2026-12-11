@@ -1,4 +1,18 @@
 {
  "about": "RimRunnerMassachusetts 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "018f0652-4222-4947-b58c-e1708fa9587f": {
+   "awayMp": "05b4c1c3-033f-450f-971a-57c716d94555",
+   "awayScore": 65,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "gameId": "ma26-0001",
+   "homeMp": "0a169297-042a-4a8e-90d3-ad34355d34b8",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  }
+ }
 }
