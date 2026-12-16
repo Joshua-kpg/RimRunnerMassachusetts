@@ -2875,6 +2875,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "fb12f2b8-68c8-4ecf-a769-f032ad7d230b": {
+   "awayMp": "10646fa4-4195-4cf1-b388-4e1cff9d2845",
+   "awayScore": 72,
+   "date": "2026-12-15",
+   "forfeit": false,
+   "gameId": "ma26-x012",
+   "gameType": "conference",
+   "homeMp": "b6c0b114-4bff-4e88-a6ef-05a5986fa35c",
+   "homeScore": 48,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "fb54a9fc-e68c-4f86-b977-092d72bf3dd8": {
    "awayMp": "cd3795f5-f1e0-4b58-b507-1609f7a57387",
    "awayScore": 52,
