@@ -1276,6 +1276,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "3043d413-8b71-4284-bd13-fd75f0fbb82f": {
+   "awayMp": "f712e8c4-018f-44a7-88a8-5f4a28972ef5",
+   "awayScore": 67,
+   "date": "2026-12-20",
+   "forfeit": false,
+   "gameId": "ma26-0477",
+   "homeMp": "ea22a5ea-656a-4a9d-a464-aa8003ca89a0",
+   "homeScore": 73,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "3089e4fc-9af9-4635-897a-248255b7fa35": {
    "awayMp": "3bf133b0-89ca-4d7a-8320-a56bde2bb230",
    "awayScore": 43,
@@ -2622,6 +2635,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "6a38f1c3-e309-4a63-ba27-5d1234db52aa": {
+   "awayMp": "412d7072-338e-42a6-8304-a019d35d9f7c",
+   "awayScore": 67,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "ma26-0510",
+   "homeMp": "e08920eb-b946-4990-9f1d-05ea285f8e0e",
+   "homeScore": 71,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "6bfd58f4-b3bd-46c3-b57f-19f23a3e3582": {
    "awayMp": "57a02bf4-53fd-4268-b5a7-c8f4f37d9f12",
    "awayScore": 65,
@@ -3232,6 +3258,19 @@
    "gameId": "ma26-0053",
    "homeMp": "955f3777-e9de-4caa-bd87-c97b4e8a9dcb",
    "homeScore": 44,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "87810b14-93dd-46f3-ab7a-b6301f7a4cbf": {
+   "awayMp": "108d83de-48d5-4e3f-82a8-39906726501d",
+   "awayScore": 57,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "ma26-0512",
+   "homeMp": "9a100240-2d26-4915-88b3-932dadd4a8b5",
+   "homeScore": 54,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
@@ -4625,6 +4664,19 @@
    "gameId": "ma26-0271",
    "homeMp": "f6f062b2-8b27-4ad6-8758-0b84e35983ba",
    "homeScore": 62,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "bf5e43a6-ed2b-4be3-82c0-79a130703e99": {
+   "awayMp": "c8c3f540-6f22-478d-ae15-438cee2bd664",
+   "awayScore": 50,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "ma26-0481",
+   "homeMp": "6abf90d3-06dd-4d99-873e-c3e34955c097",
+   "homeScore": 56,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
