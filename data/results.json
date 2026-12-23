@@ -1291,6 +1291,32 @@
    "state": "applied",
    "winner": "away"
   },
+  "2aa71a60-00fb-46b1-87a3-47cb9e18e308": {
+   "awayMp": "ee7ebec6-0537-459d-9190-aa4188e22424",
+   "awayScore": 59,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ma26-0560",
+   "homeMp": "156cb1b8-a216-4f0f-b1c4-fe3c4957195f",
+   "homeScore": 46,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "2ab5a0d4-1c3c-416f-a40d-f20b66fc717b": {
+   "awayMp": "7c840b50-de0b-4c47-b40d-728da4fc39bd",
+   "awayScore": 50,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "gameId": "ma26-0531",
+   "homeMp": "0b04c5d3-fd48-4f7e-8ce7-906bb1bf6073",
+   "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "2c71e246-07f9-422f-9d73-fda4ebc6a843": {
    "awayMp": "40e986e9-9ed7-4f26-8f05-4bfbd1574aa3",
    "awayScore": 31,
@@ -2519,6 +2545,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "5b3013ab-03cd-4e7c-ac77-5ed2fe1f2691": {
+   "awayMp": "842cf5c9-a40c-4f09-9efb-1b267a6e4943",
+   "awayScore": 50,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ma26-0618",
+   "homeMp": "f6f062b2-8b27-4ad6-8758-0b84e35983ba",
+   "homeScore": 70,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "5be9e797-bbe4-4b72-852b-a6ca3528e970": {
    "awayMp": "c405bc0e-85ca-4419-a5ee-7a0ebe7caae9",
@@ -5242,6 +5281,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "away"
+  },
+  "c2e2afd2-e884-42a7-9861-36dcb0e88ee8": {
+   "awayMp": "1f6b93c5-739d-4612-a4bf-bee21631ba07",
+   "awayScore": 47,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ma26-0607",
+   "homeMp": "767533f2-79fa-4312-92ab-d5693b2136fd",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
   },
   "c2effd14-59e5-4889-b719-96de8131c144": {
    "awayMp": "036c1fd8-2c4d-477b-8070-e056b72a3fec",
