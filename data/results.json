@@ -5684,6 +5684,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "c154a699-7216-48ca-b611-fc30df288e81": {
+   "awayMp": "23a0f111-54a8-46a5-89bb-ce00193de7fd",
+   "awayScore": 44,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ma26-0606",
+   "homeMp": "150ad294-b399-472c-a0a8-a4c6b59a85f5",
+   "homeScore": 74,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "c154d897-04e9-4d44-ad17-51c782c2911c": {
    "awayMp": "392ba0ac-fa3a-4ee7-9eb9-1a5e85ef674d",
    "awayScore": 52,
