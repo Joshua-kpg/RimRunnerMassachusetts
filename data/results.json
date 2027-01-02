@@ -7523,6 +7523,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "b9ffdefd-8278-45a0-99fd-0feec02ca00f": {
+   "awayMp": "e89b28ed-e6c2-4abe-8f4d-3dcf163a614a",
+   "awayScore": 51,
+   "date": "2027-01-02",
+   "forfeit": false,
+   "gameId": "ma26-0780",
+   "homeMp": "ebfdb5dc-f288-4971-86b9-21810fe847d3",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
   "ba5cc442-0b65-49c4-8a7f-72666935f270": {
    "awayMp": "5d007e6c-10e6-4063-8e34-f91d5a0a38bf",
    "awayScore": 48,
